@@ -1,0 +1,5 @@
+# Export Notes
+
+- Save landmarks per frame as CSV files: frame_index, x1, y1, z1, x2, ...
+- Maintain a labels mapping file at `data/labels.csv`
+- Keep a consistent naming convention for files

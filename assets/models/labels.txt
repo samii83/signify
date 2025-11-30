@@ -1,0 +1,5 @@
+hello
+thank_you
+yes
+no
+please

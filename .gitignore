@@ -1,0 +1,19 @@
+# Flutter
+.build/
+.dart_tool/
+.packages
+*.iml
+.idea/
+android/.gradle/
+pubspec.lock
+
+# Python
+__pycache__/
+*.pyc
+env/
+venv/
+.env
+
+# Misc
+.DS_Store
+.vscode/
